@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "desbloquearTodo": true,
+  "fases": [
+    "fase1-cine.json",
+    "fase2-videojuegos.json",
+    "fase3-buceo.json",
+    "fase4-fotos.json"
+  ]
+}

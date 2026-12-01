@@ -1,0 +1,328 @@
+{
+  "id": "cine",
+  "title": "Cine y Arcane",
+  "subtitle": "Fase 1",
+  "icon": "🎬",
+  "intro": "Para empezar, lo que mejor se te da desde el sofá: actores, directores, mutantes, la Tierra Media y películas que ya son historia. Y, como no podía faltar, un examen de Piltover y Zaun (con una escapada a Noxus).",
+  "fragment": "0",
+  "completionText": "¡Fase de cine superada! Guarda bien este número: lo necesitarás al final.",
+  "completionMessage": "Ya puedes abrir el regalo 1",
+  "games": [
+    {
+      "id": "crucigrama",
+      "type": "crossword",
+      "title": "Crucigrama de cine",
+      "intro": "Escribe sin tildes ni espacios. Tienes 8 pistas de letra para todo el crucigrama. Pulsa «Comprobar» cuando quieras ver qué palabras están bien.",
+      "maxHints": 8,
+      "rows": 17,
+      "cols": 17,
+      "words": [
+        {
+          "answer": "LOBEZNO",
+          "clue": "Garras de adamantium y patillas imposibles: el X-Men de Hugh Jackman, según el doblaje español",
+          "row": 0,
+          "col": 3,
+          "dir": "A"
+        },
+        {
+          "answer": "OPPENHEIMER",
+          "clue": "Siete Oscar en 2024 para una explosión que se rodó sin efectos digitales",
+          "row": 0,
+          "col": 9,
+          "dir": "D"
+        },
+        {
+          "answer": "SUSTANCIA",
+          "clue": "Demi Moore se inyecta una versión mejor de sí misma en «La ___»",
+          "row": 0,
+          "col": 12,
+          "dir": "D"
+        },
+        {
+          "answer": "GLADIATOR",
+          "clue": "«Me llamo Máximo Décimo Meridio, comandante de los ejércitos del norte…»",
+          "row": 0,
+          "col": 14,
+          "dir": "D"
+        },
+        {
+          "answer": "MITHRIL",
+          "clue": "Metal élfico de la cota que Bilbo regala a Frodo y que le salva de la lanza del troll en Moria",
+          "row": 0,
+          "col": 16,
+          "dir": "D"
+        },
+        {
+          "answer": "HABLECONELLA",
+          "clue": "Almodóvar ganó el Oscar al mejor guion original con esta película de 2002: dos hombres velan a dos mujeres en coma (todo junto)",
+          "row": 2,
+          "col": 1,
+          "dir": "D"
+        },
+        {
+          "answer": "MAGNETO",
+          "clue": "Erik Lehnsherr, el mutante que dobla el metal a su antojo, amigo y rival del profesor X",
+          "row": 2,
+          "col": 3,
+          "dir": "D"
+        },
+        {
+          "answer": "PALANTIR",
+          "clue": "Piedra vidente de Orthanc: Saruman habla a través de ella con Sauron, y Pippin no debió mirar dentro",
+          "row": 3,
+          "col": 0,
+          "dir": "A"
+        },
+        {
+          "answer": "XAVIER",
+          "clue": "Profesor Charles ___, telépata y fundador de la escuela para jóvenes con talento",
+          "row": 4,
+          "col": 11,
+          "dir": "A"
+        },
+        {
+          "answer": "DENETHOR",
+          "clue": "Senescal de Gondor que cena tranquilamente mientras Pippin canta y Faramir cabalga hacia Osgiliath",
+          "row": 6,
+          "col": 0,
+          "dir": "A"
+        },
+        {
+          "answer": "TODOSOBREMIMADRE",
+          "clue": "Manuela viaja a Barcelona buscando al padre de su hijo: Oscar a mejor película de habla no inglesa para Almodóvar en 2000 (todo junto)",
+          "row": 8,
+          "col": 0,
+          "dir": "A"
+        },
+        {
+          "answer": "MATRIX",
+          "clue": "¿Pastilla roja o pastilla azul? Neo eligió bien",
+          "row": 8,
+          "col": 11,
+          "dir": "D"
+        },
+        {
+          "answer": "INTERSTELLAR",
+          "clue": "Una hora en el planeta de Miller son siete años en la Tierra",
+          "row": 10,
+          "col": 5,
+          "dir": "A"
+        },
+        {
+          "answer": "ANDURIL",
+          "clue": "La Llama del Oeste: la espada de Aragorn, reforjada con los fragmentos de Narsil",
+          "row": 10,
+          "col": 15,
+          "dir": "D"
+        },
+        {
+          "answer": "GUACA",
+          "clue": "En «Jamón, jamón», Carmen le pregunta a José Luis si quiere que le «haga el loro»… y empieza con esto",
+          "row": 11,
+          "col": 3,
+          "dir": "D"
+        },
+        {
+          "answer": "PARASITOS",
+          "clue": "Bong Joon-ho hizo historia con ella: primera película de habla no inglesa que gana el Oscar a mejor película",
+          "row": 13,
+          "col": 0,
+          "dir": "A"
+        },
+        {
+          "answer": "CHALAMET",
+          "clue": "Paul Atreides, Willy Wonka y Bob Dylan comparten esta cara",
+          "row": 15,
+          "col": 1,
+          "dir": "A"
+        },
+        {
+          "answer": "TITANIC",
+          "clue": "Jack, Rose, un iceberg y una puerta en la que (quizá) cabían los dos",
+          "row": 15,
+          "col": 10,
+          "dir": "A"
+        }
+      ]
+    },
+    {
+      "id": "arcane",
+      "type": "quiz",
+      "title": "Quiz de Arcane",
+      "intro": "Como no aciertes todas me largo de esta casa!",
+      "passScore": 1,
+      "questions": [
+        {
+          "text": "¿Cómo se llama el bar de Vander en la ciudad subterránea?",
+          "type": "text",
+          "accept": [
+            "La Última Gota",
+            "Última Gota",
+            "The Last Drop",
+            "Last Drop"
+          ],
+          "explanation": "The Last Drop: el refugio de Vander, Vi, Powder, Mylo y Claggor."
+        },
+        {
+          "text": "¿Quién llamó «Jinx» a Powder por primera vez?",
+          "options": [
+            "Silco, al adoptarla",
+            "Mylo, durante el atraco en Piltover",
+            "Vi, justo después de la explosión",
+            "Sevika, en la fábrica de Shimmer"
+          ],
+          "correct": 2,
+          "explanation": "Tras la explosión que mató a Mylo y Claggor, Vi le grita que es un gafe, una «jinx». El nombre se le queda para siempre."
+        },
+        {
+          "text": "¿Cómo se ganó Silco la cicatriz y el ojo dañado?",
+          "options": [
+            "Una explosión de Hextech",
+            "Vander intentó ahogarlo en el río",
+            "Un ataque de los ejecutores",
+            "Un experimento de Singed"
+          ],
+          "correct": 1,
+          "explanation": "Su antiguo hermano de armas lo sumergió en las aguas contaminadas. Silco no lo olvidó nunca."
+        },
+        {
+          "text": "¿Cómo se llama la prisión donde Vi pasa años encerrada antes de que Caitlyn la saque?",
+          "type": "text",
+          "accept": [
+            "Stillwater",
+            "Prisión de Stillwater",
+            "Aguas Quietas",
+            "Aguasquietas"
+          ],
+          "explanation": "Stillwater, la prisión donde la dejó Marcus por orden de Silco."
+        },
+        {
+          "text": "¿Quién lidera a los Firelights desde su árbol escondido?",
+          "type": "text",
+          "accept": [
+            "Ekko",
+            "Eko"
+          ],
+          "explanation": "Ekko, el amigo de la infancia de Powder."
+        },
+        {
+          "text": "¿Qué le pasa a Sky, la ayudante de Viktor?",
+          "options": [
+            "Se marcha a Noxus",
+            "La atrapan los ejecutores",
+            "Muere durante un experimento con el Hexcore",
+            "Se une a los Firelights"
+          ],
+          "correct": 2,
+          "explanation": "El Hexcore se descontrola y la desintegra. Viktor nunca se lo perdona."
+        },
+        {
+          "text": "¿Qué relación tiene Ambessa Medarda con Mel?",
+          "options": [
+            "Es su tía",
+            "Es su madre",
+            "Es su mentora en el Consejo",
+            "Es su hermana mayor"
+          ],
+          "correct": 1,
+          "explanation": "La señora de la guerra noxiana es la madre de Mel, y no precisamente de las cariñosas."
+        },
+        {
+          "text": "Warwick, la bestia de los laboratorios de Singed, es en realidad… ¿quién?",
+          "type": "text",
+          "accept": [
+            "Vander"
+          ],
+          "explanation": "Vander sobrevivió a duras penas y Singed lo convirtió en la bestia."
+        },
+        {
+          "text": "¿Cómo muere Silco?",
+          "options": [
+            "Lo mata Vi en el puente",
+            "Le dispara Jinx",
+            "Lo traiciona Sevika",
+            "Cae en la explosión del Consejo"
+          ],
+          "correct": 1,
+          "explanation": "En la «fiesta del té», con Vi y Caitlyn atadas, la pistola de Jinx acaba disparando a Silco, que muere diciéndole que es perfecta."
+        },
+        {
+          "text": "¿Contra qué dispara Jinx el cohete con la gema Hextech al final de la primera temporada?",
+          "options": [
+            "La academia de Heimerdinger",
+            "El puente de Piltover",
+            "La sala del Consejo",
+            "El laboratorio de Jayce"
+          ],
+          "correct": 2,
+          "explanation": "Un cohete directo a los consejeros reunidos. Así arranca la guerra de la segunda temporada."
+        },
+        {
+          "text": "¿Cómo se llama la niña a la que Jinx cuida en la segunda temporada?",
+          "type": "text",
+          "accept": [
+            "Isha"
+          ],
+          "explanation": "Isha, la pequeña que acaba siendo la «hermanita» de Jinx."
+        },
+        {
+          "text": "¿Quién creó el Shimmer?",
+          "type": "text",
+          "accept": [
+            "Singed"
+          ],
+          "explanation": "Singed, el químico que trabaja para Silco y que después experimenta con Vander."
+        },
+        {
+          "text": "¿Cómo se llama la madre de Caitlyn?",
+          "type": "text",
+          "accept": [
+            "Cassandra",
+            "Casandra",
+            "Cassandra Kiramman"
+          ],
+          "explanation": "Cassandra Kiramman, consejera; muere tras el atentado contra el Consejo."
+        },
+        {
+          "text": "¿Qué grupo pone voz a «Enemy», la canción de apertura?",
+          "options": [
+            "Twenty One Pilots",
+            "Imagine Dragons con JID",
+            "Sting y Ray Chen",
+            "Bea Miller"
+          ],
+          "correct": 1,
+          "explanation": "Imagine Dragons y JID. Seguro que la has tarareado más de una vez."
+        },
+        {
+          "text": "Ambessa y Mel vienen de un imperio militar que es el siguiente gran escenario del universo de Arcane. ¿Cómo se llama?",
+          "type": "text",
+          "accept": [
+            "Noxus"
+          ],
+          "explanation": "Noxus. Tras el final de Arcane, su creador Christian Linke contó que el siguiente proyecto lleva tiempo en marcha en Fortiche."
+        },
+        {
+          "text": "Lo que viene: Christian Linke, creador de Arcane, contó qué regiones de Runeterra explorarán después. ¿Cuáles?",
+          "options": [
+            "Noxus, Jonia y Demacia",
+            "Noxus, Freljord y Targon",
+            "Bilgewater, Ixtal y Noxus",
+            "Noxus, Shurima y Jonia"
+          ],
+          "correct": 0,
+          "explanation": "Noxus, Jonia y Demacia. Riot matizó que son regiones a explorar, no necesariamente tres series separadas, y de momento no hay título ni fecha oficial."
+        },
+        {
+          "text": "Lo que viene: en «Welcome to Noxus», la cinemática de Fortiche que abrió la temporada 2025 de League of Legends, una cara conocida de Arcane llega al corazón del imperio. ¿Quién?",
+          "type": "text",
+          "accept": [
+            "Mel",
+            "Mel Medarda"
+          ],
+          "explanation": "Mel Medarda. Riot insistió en que no es el tráiler de una serie… aunque tiene el mismo estilo y la misma dirección de arte que Arcane."
+        }
+      ]
+    }
+  ]
+}

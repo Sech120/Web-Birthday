@@ -1,0 +1,510 @@
+{
+  "id": "videojuegos",
+  "title": "Videojuegos",
+  "subtitle": "Fase 2",
+  "icon": "🎮",
+  "intro": "Diez años de mandos, Switch y PC. Primero adivina el juego por sus fotogramas, luego demuestra que sabes de gráficos y, al final, volvemos a un viaje que hicimos juntos hace poco: The Last of Us.",
+  "fragment": "8",
+  "completionText": "¡Fase de videojuegos superada! Aquí tienes el segundo número.",
+  "completionMessage": "Ya puedes abrir el regalo 2",
+  "games": [
+    {
+      "id": "framed",
+      "type": "framed",
+      "title": "Framed: adivina el juego",
+      "intro": "El framed.wtf de toda la vida y encima con videojuegos. Si no lo adivinas a la primera es que he hecho muy buenas capturas.",
+      "passScore": 1,
+      "rounds": [
+        {
+          "id": "r1",
+          "answer": "Red Dead Redemption 2",
+          "accept": [
+            "Red Dead Redemption II",
+            "RDR2",
+            "Red Dead 2"
+          ],
+          "fact": "Es precuela del primer Red Dead Redemption y uno de los juegos más vendidos de la historia.",
+          "frames": [
+            "r1/1.png",
+            "r1/2.png",
+            "r1/3.png",
+            "r1/4.png",
+            "r1/5.png",
+            "r1/6.png"
+          ]
+        },
+        {
+          "id": "r2",
+          "answer": "BioShock",
+          "accept": [
+            "Bioshock 1",
+            "Bio Shock",
+            "BioShock Remastered"
+          ],
+          "fact": "Andrew Ryan levantó Rapture en el fondo del Atlántico. Tuvo secuela en 2010 y luego llegó Infinite (2013), que cambió el mar por una ciudad en las nubes.",
+          "frames": [
+            "r2/1.png",
+            "r2/2.png",
+            "r2/3.png",
+            "r2/4.png",
+            "r2/5.png",
+            "r2/6.png"
+          ]
+        },
+        {
+          "id": "r3",
+          "answer": "Marvel's Spider-Man Remastered",
+          "accept": [
+            "Spider-Man Remastered",
+            "Spiderman Remastered",
+            "Marvel Spider-Man Remastered",
+            "Spider-Man Remasterizado"
+          ],
+          "fact": "La remasterización salió con la PS5 y después en PC. La secuela, Marvel's Spider-Man 2, llegó en 2023.",
+          "frames": [
+            "r3/1.png",
+            "r3/2.png",
+            "r3/3.png",
+            "r3/4.png",
+            "r3/5.png",
+            "r3/6.png"
+          ]
+        },
+        {
+          "id": "r4",
+          "answer": "Destiny 2",
+          "accept": [
+            "Destiny II"
+          ],
+          "fact": "Su expansión La Forma Final (2024) cerró la saga de la Luz y la Oscuridad que empezó en 2014.",
+          "frames": [
+            "r4/1.png",
+            "r4/2.png",
+            "r4/3.png",
+            "r4/4.png",
+            "r4/5.png",
+            "r4/6.png"
+          ]
+        },
+        {
+          "id": "r5",
+          "answer": "Dark Souls Remastered",
+          "accept": [
+            "Dark Souls Remasterizado",
+            "Dark Souls 1 Remastered"
+          ],
+          "fact": "El juego que convirtió «Prepare to die» en todo un género. La remasterización llegó también a Switch.",
+          "frames": [
+            "r5/1.png",
+            "r5/2.png",
+            "r5/3.png",
+            "r5/4.png",
+            "r5/5.png",
+            "r5/6.png"
+          ]
+        },
+        {
+          "id": "r6",
+          "answer": "Elden Ring",
+          "accept": [
+            "Elden",
+            "Eldenring"
+          ],
+          "fact": "GOTY 2022. Su expansión Shadow of the Erdtree salió en 2024.",
+          "frames": [
+            "r6/1.png",
+            "r6/2.png",
+            "r6/3.png",
+            "r6/4.png",
+            "r6/5.png",
+            "r6/6.png"
+          ]
+        },
+        {
+          "id": "r7",
+          "answer": "Final Fantasy XVI",
+          "accept": [
+            "Final Fantasy 16",
+            "FFXVI",
+            "FF16",
+            "FF XVI"
+          ],
+          "fact": "Fue exclusivo de PS5 hasta su llegada a PC en 2024. Es la entrega más oscura (y más adulta) de la saga principal.",
+          "frames": [
+            "r7/1.png",
+            "r7/2.png",
+            "r7/3.png",
+            "r7/4.png",
+            "r7/5.png",
+            "r7/6.png"
+          ]
+        },
+        {
+          "id": "r8",
+          "answer": "The Witcher 3: Wild Hunt",
+          "accept": [
+            "The Witcher 3",
+            "Witcher 3",
+            "Witcher 3 Wild Hunt",
+            "The Witcher III",
+            "TW3"
+          ],
+          "fact": "GOTY 2015. Su expansión Blood and Wine está considerada una de las mejores de la historia.",
+          "frames": [
+            "r8/1.png",
+            "r8/2.png",
+            "r8/3.png",
+            "r8/4.png",
+            "r8/5.png",
+            "r8/6.png"
+          ]
+        }
+      ],
+      "options": [
+        "Elden Ring",
+        "Dark Souls III",
+        "Sekiro: Shadows Die Twice",
+        "Bloodborne",
+        "The Legend of Zelda: Breath of the Wild",
+        "The Legend of Zelda: Tears of the Kingdom",
+        "Super Mario Odyssey",
+        "Super Mario Bros. Wonder",
+        "Mario Kart 8 Deluxe",
+        "Mario Kart World",
+        "Animal Crossing: New Horizons",
+        "Pokémon Leyendas: Arceus",
+        "Splatoon 3",
+        "Red Dead Redemption 2",
+        "Grand Theft Auto V",
+        "God of War",
+        "God of War Ragnarök",
+        "Horizon Zero Dawn",
+        "Horizon Forbidden West",
+        "Ghost of Tsushima",
+        "Marvel's Spider-Man 2",
+        "The Last of Us Part II",
+        "Uncharted 4: El desenlace del ladrón",
+        "Death Stranding",
+        "Astro Bot",
+        "Ratchet & Clank: Una dimensión aparte",
+        "It Takes Two",
+        "Split Fiction",
+        "A Way Out",
+        "Hades",
+        "Hades II",
+        "Hollow Knight",
+        "Celeste",
+        "Stardew Valley",
+        "Cuphead",
+        "Baldur's Gate 3",
+        "Divinity: Original Sin 2",
+        "Disco Elysium",
+        "Clair Obscur: Expedition 33",
+        "Cyberpunk 2077",
+        "The Witcher 3: Wild Hunt",
+        "Resident Evil Village",
+        "Resident Evil 4",
+        "Final Fantasy VII Remake",
+        "Persona 5 Royal",
+        "Minecraft",
+        "Fortnite",
+        "Among Us",
+        "Overcooked! 2",
+        "BioShock 2",
+        "BioShock Infinite",
+        "Destiny",
+        "Halo Infinite",
+        "Dark Souls II",
+        "Demon's Souls",
+        "Final Fantasy XV",
+        "Final Fantasy VII Rebirth",
+        "Marvel's Spider-Man: Miles Morales",
+        "Assassin's Creed Valhalla",
+        "Red Dead Redemption",
+        "Skyrim",
+        "Dragon Age: Inquisition",
+        "Mass Effect Legendary Edition"
+      ]
+    },
+    {
+      "id": "graficos",
+      "type": "quiz",
+      "title": "Preguntas técnicas",
+      "intro": "Se que te gusta muchisimo lo que hay dentro de un ordenador, pero en realidad no se cuanto. A ver si eres capaz de acertar más de una.",
+      "passScore": 1,
+      "questions": [
+        {
+          "text": "¿Qué técnica, que llegó a las gráficas domésticas con las NVIDIA RTX 20 en 2018, simula el recorrido real de la luz?",
+          "options": [
+            "Teselación",
+            "Ray tracing en tiempo real",
+            "Anti-aliasing temporal",
+            "Ambient occlusion"
+          ],
+          "correct": 1,
+          "explanation": "El trazado de rayos calcula reflejos, sombras e iluminación siguiendo la luz de verdad. Muy bonito… y muy caro para la GPU."
+        },
+        {
+          "text": "¿Qué significa DLSS?",
+          "options": [
+            "Dynamic Light Shadow System",
+            "Deep Learning Super Sampling",
+            "Direct Level Streaming Service",
+            "Dual Layer Screen Sync"
+          ],
+          "correct": 1,
+          "explanation": "Una IA reescala la imagen desde una resolución menor: más FPS casi sin perder nitidez."
+        },
+        {
+          "text": "Unreal Engine 5 presume de dos tecnologías: la geometría virtualizada y la iluminación global dinámica. ¿Cómo se llaman?",
+          "options": [
+            "Nanite y Lumen",
+            "Frostbite y RAGE",
+            "Decima y Havok",
+            "Nanite y Glacier"
+          ],
+          "correct": 0,
+          "explanation": "Nanite permite modelos con millones de polígonos y Lumen ilumina la escena en tiempo real."
+        },
+        {
+          "text": "Death Stranding usa el motor gráfico creado por Guerrilla Games para Horizon. ¿Cómo se llama?",
+          "options": [
+            "Fox Engine",
+            "Decima",
+            "RE Engine",
+            "Creation Engine"
+          ],
+          "correct": 1,
+          "explanation": "Kojima eligió Decima tras visitar Guerrilla; el motor se llama así por la isla japonesa de Dejima."
+        },
+        {
+          "text": "¿Qué técnica le da a Zelda: Breath of the Wild su aspecto de dibujo animado pintado a mano?",
+          "options": [
+            "Fotogrametría",
+            "Cel shading",
+            "Path tracing",
+            "Voxeles"
+          ],
+          "correct": 1,
+          "explanation": "El cel shading reduce las sombras a bloques de color, como en un dibujo, y envejece de maravilla."
+        },
+        {
+          "text": "Ghost of Tsushima tiene un modo en blanco y negro con grano de película homenaje a un director japonés. ¿Cuál?",
+          "options": [
+            "Modo Miyazaki",
+            "Modo Kurosawa",
+            "Modo Ozu",
+            "Modo Kitano"
+          ],
+          "correct": 1,
+          "explanation": "El modo Kurosawa, por Akira Kurosawa, el de Los siete samuráis."
+        },
+        {
+          "text": "¿Qué juego de PS5 (2021) presumía del SSD saltando entre dimensiones casi sin tiempos de carga?",
+          "options": [
+            "Returnal",
+            "Ratchet & Clank: Una dimensión aparte",
+            "Demon's Souls",
+            "Spider-Man: Miles Morales"
+          ],
+          "correct": 1,
+          "explanation": "Las fisuras de Ratchet & Clank: Rift Apart eran el escaparate perfecto del SSD."
+        },
+        {
+          "text": "¿Qué juego ganó el GOTY de The Game Awards 2024?",
+          "options": [
+            "Final Fantasy VII Rebirth",
+            "Elden Ring: Shadow of the Erdtree",
+            "Astro Bot",
+            "Black Myth: Wukong"
+          ],
+          "correct": 2,
+          "explanation": "Astro Bot, el robotito de Team Asobi, se llevó el premio gordo."
+        },
+        {
+          "text": "¿Cuál es el juego más vendido de Nintendo Switch 1?",
+          "options": [
+            "Animal Crossing: New Horizons",
+            "Super Smash Bros. Ultimate",
+            "Mario Kart 8 Deluxe",
+            "Zelda: Breath of the Wild"
+          ],
+          "correct": 2,
+          "explanation": "Mario Kart 8 Deluxe, con diferencia."
+        },
+        {
+          "text": "En las opciones de muchos juegos de PS5 eliges entre «modo calidad» y «modo rendimiento». ¿Qué prioriza el de rendimiento?",
+          "options": [
+            "Resolución 4K nativa",
+            "Ray tracing completo",
+            "Más fotogramas por segundo, normalmente 60",
+            "Texturas en alta definición"
+          ],
+          "correct": 2,
+          "explanation": "Sacrifica algo de resolución o efectos para ir más fluido, normalmente a 60 fps."
+        }
+      ]
+    },
+    {
+      "id": "tlou",
+      "type": "quiz",
+      "title": "The Last of Us",
+      "intro": "Acertijos (escribe la respuesta) y preguntas sobre la historia de Joel y Ellie. Necesitas 11 de 14.",
+      "passScore": 1,
+      "questions": [
+        {
+          "text": "Acertijo: hago clic pero no soy un ratón; no veo, pero si haces ruido te encuentro. ¿Qué soy?",
+          "type": "text",
+          "accept": [
+            "Chasqueador",
+            "Chasqueadores",
+            "Clicker",
+            "Clickers"
+          ],
+          "explanation": "Los chasqueadores se orientan por ecolocalización. Agacharse y no correr era la ley."
+        },
+        {
+          "text": "Acertijo: un regalo de cumpleaños que una hija hizo a su padre, roto la noche en que todo empezó. Joel lo llevó en la muñeca veinte años. ¿Qué es?",
+          "type": "text",
+          "accept": [
+            "Reloj",
+            "Un reloj",
+            "El reloj"
+          ],
+          "explanation": "El reloj que Sarah le regala a Joel. Se rompe esa misma noche."
+        },
+        {
+          "text": "Acertijo: cuello largo, manchas y un momento de calma en mitad del fin del mundo, en Salt Lake City. ¿Qué es?",
+          "type": "text",
+          "accept": [
+            "Jirafa",
+            "Jirafas",
+            "La jirafa",
+            "Las jirafas"
+          ],
+          "explanation": "Probablemente la escena más bonita del juego."
+        },
+        {
+          "text": "Acertijo: brillamos en la oscuridad y buscamos la cura. ¿Cómo nos llamamos?",
+          "type": "text",
+          "accept": [
+            "Luciérnagas",
+            "Las Luciérnagas",
+            "Fireflies"
+          ],
+          "explanation": "Las Luciérnagas, la milicia de Marlene."
+        },
+        {
+          "text": "Acertijo: Ellie me lleva en la mochila y con mis juegos de palabras le saca una sonrisa a Joel (o un suspiro). ¿Qué soy?",
+          "type": "text",
+          "accept": [
+            "Libro de chistes",
+            "Un libro de chistes",
+            "El libro de chistes",
+            "Chistes"
+          ],
+          "explanation": "«No Pun Intended: Volume Too». Malísimos y perfectos."
+        },
+        {
+          "text": "¿En qué ciudad empieza todo la noche del brote?",
+          "options": [
+            "Boston",
+            "Austin",
+            "Pittsburgh",
+            "Jackson"
+          ],
+          "correct": 1,
+          "explanation": "Austin, Texas. Ahí empieza el prólogo con Sarah."
+        },
+        {
+          "text": "¿Quién se sacrifica en el Capitolio para que Joel y Ellie puedan huir?",
+          "options": [
+            "Marlene",
+            "Maria",
+            "Bill",
+            "Tess"
+          ],
+          "correct": 3,
+          "explanation": "Tess está infectada y se queda atrás para frenar a los militares."
+        },
+        {
+          "text": "¿Cómo se llama el pueblo de Bill, lleno de trampas?",
+          "options": [
+            "Lincoln",
+            "Jackson",
+            "Silver Lake",
+            "Bridgeville"
+          ],
+          "correct": 0,
+          "explanation": "Lincoln. Bill acaba dándoles un coche (tras la odisea de la batería)."
+        },
+        {
+          "text": "¿En qué ciudad conocen a Henry y Sam?",
+          "options": [
+            "Boston",
+            "Denver",
+            "Pittsburgh",
+            "Salt Lake City"
+          ],
+          "correct": 2,
+          "explanation": "Pittsburgh, tras la emboscada de los cazadores."
+        },
+        {
+          "text": "¿Dónde encuentran a Tommy, el hermano de Joel?",
+          "options": [
+            "En una universidad abandonada",
+            "En una presa hidroeléctrica",
+            "En un centro comercial",
+            "En una base militar"
+          ],
+          "correct": 1,
+          "explanation": "En la presa cerca de Jackson, Wyoming, que Tommy y Maria han vuelto a poner en marcha."
+        },
+        {
+          "text": "¿Cómo se llama el líder del grupo de caníbales del invierno?",
+          "options": [
+            "David",
+            "James",
+            "Robert",
+            "Henry"
+          ],
+          "correct": 0,
+          "explanation": "David. Ellie acaba con él en el restaurante en llamas."
+        },
+        {
+          "text": "En el DLC Left Behind, ¿con qué amiga pasa Ellie la noche en el centro comercial?",
+          "options": [
+            "Tess",
+            "Dina",
+            "Sarah",
+            "Riley"
+          ],
+          "correct": 3,
+          "explanation": "Riley, su mejor amiga, que se había unido a las Luciérnagas."
+        },
+        {
+          "text": "¿Qué intenta aprender Ellie durante el viaje sin conseguirlo?",
+          "options": [
+            "Nadar",
+            "Silbar",
+            "Conducir",
+            "Disparar con arco"
+          ],
+          "correct": 1,
+          "explanation": "Ellie no sabe silbar, y le fastidia bastante."
+        },
+        {
+          "text": "¿Qué le pide Ellie a Joel en la última escena?",
+          "options": [
+            "Que vuelvan a buscar a Marlene",
+            "Que le jure que lo que le ha contado de las Luciérnagas es verdad",
+            "Que le enseñe a tocar la guitarra",
+            "Que se queden en Jackson para siempre"
+          ],
+          "correct": 1,
+          "explanation": "«Júramelo»… «Te lo juro»… «Vale». Escalofríos."
+        }
+      ]
+    }
+  ]
+}

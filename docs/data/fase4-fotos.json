@@ -1,0 +1,116 @@
+{
+  "id": "fotos",
+  "title": "Viajes y fotos",
+  "subtitle": "Fase 4",
+  "icon": "📷",
+  "intro": "Nuestras fotos: ciudades, festivales y países donde hemos estado. Mira cada una y responde lo que te pregunte.",
+  "fragment": "1",
+  "completionText": "¡Lo has conseguido! Este es el último número de la combinación.",
+  "games": [
+    {
+      "id": "geo",
+      "type": "geo",
+      "title": "¿Dónde estábamos?",
+      "intro": "Espero que seas capaz de sacar la anécdota que hay detras de cada foto.",
+      "passScore": 1,
+      "photos": [
+        {
+          "id": "p01",
+          "file": "p01.jpg",
+          "ask": "ciudad",
+          "accept": [ "Madrid" ],
+          "answer": "Ver al Madrid y encima despedir al grande y legendario Carvajal (y a un negro que no habias visto jamás)",
+          "fact": "En el Santiago Bernabéu, en mayo de 2026."
+        },
+        {
+          "id": "p02",
+          "file": "p02.jpg",
+          "ask": "ciudad",
+          "accept": [ "Bilbao", "Bilbo" ],
+          "answer": "CONSEGUIDO! SUB 1 HORA Y SUB 5:50 EL KM!!!!! Y pedazo chuletón como sindicalistas.",
+          "fact": "Octubre de 2026."
+        },
+        {
+          "id": "p03",
+          "file": "p03.jpg",
+          "ask": "ciudad",
+          "accept": [ "San Lorenzo de El Escorial", "El Escorial", "Escorial" ],
+          "answer": "La vez que mejor he comido en mi vida. (Si, voy en chinos y camisa a andar por el campo, que te pasa?)",
+          "fact": "Noviembre de 2026."
+        },
+        {
+          "id": "p04",
+          "file": "p04.jpg",
+          "ask": "ciudad",
+          "accept": [ "La Manga", "La Manga del Mar Menor", "Manga" ],
+          "answer": "De las mejores fotos que tengo tanto contigo como con tu padre.",
+          "fact": "Agosto de 2026."
+        },
+        {
+          "id": "p05",
+          "file": "p05.jpg",
+          "ask": "ciudad",
+          "accept": [ "La Manga", "La Manga del Mar Menor", "Manga" ],
+          "answer": "Sep, con esta foto JC descubrió que le mentíamos a diario. Nuestro viaje de escapada secreta!",
+          "fact": "Julio de 2026."
+        },
+        {
+          "id": "p06",
+          "file": "p06.jpg",
+          "ask": "ciudad",
+          "accept": [ "Málaga", "Marbella" ],
+          "answer": "Vaya explosión de emociones cuando te vi aparecer por la estación de bus, llevaba nervioso desde el día anterior. ",
+          "fact": "Agosto de 2026"
+        },
+        {
+          "id": "p07",
+          "file": "p07.jpg",
+          "ask": "festival",
+          "accept": [ "Madrid Salvaje" ],
+          "answer": "Perdí una camiseta y unas gafas pero lo que pude gritar esa noche...",
+          "fact": "Septiembre de 2026."
+        },
+        {
+          "id": "p08",
+          "file": "p08.jpg",
+          "ask": "festival",
+          "accept": [ "Monegros", "Monegros Desert Festival", "Monegros Festival" ],
+          "answer": "El mejor hand to hand que hemos hecho y el peor trayecto de mi vida en bus, tanto la ida como la vuelta",
+          "fact": "Julio de 2026, en pleno desierto."
+        },
+        {
+          "id": "p09",
+          "file": "p09.jpg",
+          "ask": "festival",
+          "accept": [ "Ortigueira", "Festival de Ortigueira", "Festival do Mundo Celta", "Mundo Celta" ],
+          "answer": "Pisar minas en la playa, gritar mientras te descojonabas con Celia e incluso ver una rave de música clásica",
+          "fact": "Julio 2026"
+        },
+        {
+          "id": "p10",
+          "file": "p10.jpg",
+          "ask": "festival",
+          "accept": [ "El Duro", "Duro" ],
+          "answer": "Sergio! Se escuchan las motos! Fiummmmm",
+          "fact": "Octubre 2026"
+        },
+        {
+          "id": "p11",
+          "file": "p11.jpg",
+          "ask": "pais",
+          "accept": [ "Grecia", "Greece" ],
+          "answer": "Gollum?",
+          "fact": "Agosto 2026"
+        },
+        {
+          "id": "p12",
+          "file": "p12.jpg",
+          "ask": "pais",
+          "accept": [ "Tanzania" ],
+          "answer": "Te mordió un jodido mono y tuve que llamar a media España para que, de repente, en tu centro de salud no le saliesen de los huevos ponertela.",
+          "fact": "Agosto 2026"
+        }
+      ]
+    }
+  ]
+}

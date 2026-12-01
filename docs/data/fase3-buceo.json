@@ -1,0 +1,251 @@
+{
+  "id": "buceo",
+  "title": "Buceo en El Hierro",
+  "subtitle": "Fase 3",
+  "icon": "🤿",
+  "intro": "En el puente de diciembre nos vamos a bucear a La Restinga, en El Hierro. Antes de meternos en el Mar de las Calmas, repasa los peces que más hemos visto y resuelve el misterio del cuaderno de inmersiones.",
+  "fragment": "1",
+  "completionText": "¡Lista para El Hierro! Aquí tienes el tercer número.",
+  "completionMessage": "Descarga tu guía de buceo para El Hierro",
+  "completionDownload": "especies",
+  "games": [
+    {
+      "id": "especies",
+      "type": "quiz",
+      "title": "¿Quién es quién?",
+      "intro": "Si, un test de peces. A ver si de verdad has prestado atención a lo que ves en vez de hacer solo INTENTOS de burbujas.",
+      "passScore": 1,
+      "questions": [
+        {
+          "text": "¿Quién es? Colores de loro, nada a golpes de aletas pectorales y nunca para quieto.",
+          "options": [
+            "Castañuela",
+            "Fredi (doncella pavo)",
+            "Serrano",
+            "Tordo"
+          ],
+          "correct": 1,
+          "explanation": "El fredi, el pez más curioso del Mediterráneo. En El Hierro lo llamarán pejeverde.",
+          "image": "especie/especies-1.jpg"
+        },
+        {
+          "text": "De pequeña es azul suuuuper eléctrico!!!",
+          "options": [
+            "Salpa",
+            "Pez cardenal",
+            "Castañuela",
+            "Boga"
+          ],
+          "correct": 2,
+          "explanation": "La castañuela: de adulta es marrón oscuro; los juveniles son azul eléctrico.",
+          "image": "especie/especies-2.jpg"
+        },
+        {
+          "text": "¿Quién es? Plateado, con bandas verticales oscuras y una mancha negra junto a la cola.",
+          "options": [
+            "Sargo",
+            "Dorada",
+            "Corvina",
+            "Lubina"
+          ],
+          "correct": 0,
+          "explanation": "El sargo, habitual en cualquier entrada desde costa.",
+          "image": "especie/especies-3.jpg"
+        },
+        {
+          "text": "¿Quién es? Rayas doradas a lo largo del cuerpo y bancos que pastan algas.",
+          "options": [
+            "Boga",
+            "Salpa",
+            "Sargo",
+            "Lisa"
+          ],
+          "correct": 1,
+          "explanation": "La salpa. Dicen que comerla puede dar alucinaciones…",
+          "image": "especie/especies-4.jpg"
+        },
+        {
+          "text": "¿Quién es? Grande, marrón con manchas claras, labios gruesos y cara de pocos amigos.",
+          "options": [
+            "Corvina",
+            "Cabracho",
+            "Mero",
+            "Dentón"
+          ],
+          "correct": 2,
+          "explanation": "El mero, el rey de las reservas marinas como las Medas o Cabo de Palos.",
+          "image": "especie/especies-5.jpg"
+        },
+        {
+          "text": "¿Quién es? Asoma de un agujero abriendo y cerrando la boca. No te está amenazando: así respira.",
+          "options": [
+            "Congrio",
+            "Morena",
+            "Anguila",
+            "Pez lagarto"
+          ],
+          "correct": 1,
+          "explanation": "La morena mediterránea, con su piel moteada de amarillo.",
+          "image": "especie/especies-6.jpg"
+        },
+        {
+          "text": "¿Quién es? Barras verticales, una mancha azul en el vientre y «garabatos» en la cabeza.",
+          "options": [
+            "Serrano (vaca serrana)",
+            "Gobio",
+            "Pez cardenal",
+            "Tordo"
+          ],
+          "correct": 0,
+          "explanation": "La vaca serrana. Su nombre científico, scriba, viene de esos dibujos que parecen escritura.",
+          "image": "especie/especies-7.jpg"
+        },
+        {
+          "text": "¿Quién es? Cambia de color y de textura, y se rodea de conchas en su madriguera.",
+          "options": [
+            "Sepia",
+            "Calamar",
+            "Pulpo",
+            "Argonauta"
+          ],
+          "correct": 2,
+          "explanation": "El pulpo común. Busca el montoncito de conchas a la entrada de su casa.",
+          "image": "especie/especies-8.jpg"
+        },
+        {
+          "text": "¿Quién es? Oscura con reflejos dorados, aletas con borde blanco, en grupos a la sombra de las rocas.",
+          "options": [
+            "Corvina",
+            "Mero",
+            "Lubina",
+            "Dentón"
+          ],
+          "correct": 0,
+          "explanation": "La corvina, otra habitual de las reservas marinas.",
+          "image": "especie/especies-9.jpg"
+        },
+        {
+          "text": "¿Quién es? Rojo anaranjado, ojos grandes, escondido en grietas y cuevas.",
+          "options": [
+            "Tres colas",
+            "Pez cardenal",
+            "Castañuela",
+            "Fredi"
+          ],
+          "correct": 1,
+          "explanation": "El pez cardenal (o reyezuelo). El macho incuba los huevos en la boca.",
+          "image": "especie/especies-10.jpg"
+        },
+        {
+          "text": "¿Quién es? Camuflado, con espinas venenosas y apéndices en la cabeza. Mira bien dónde pones la mano.",
+          "options": [
+            "Rape",
+            "Pez sapo",
+            "Cabracho",
+            "Mero"
+          ],
+          "correct": 2,
+          "explanation": "El cabracho, campeón del camuflaje.",
+          "image": "especie/especies-11.jpg"
+        },
+        {
+          "text": "Ah, estuviste en Tanzania?????",
+          "options": [
+            "Pez pipa",
+            "Caballito de mar",
+            "Dragón de mar",
+            "Pez aguja"
+          ],
+          "correct": 1,
+          "explanation": "El caballito de mar narigudo, que vive enganchado a la posidonia.",
+          "image": "especie/especies-12.jpg"
+        }
+      ],
+      "download": {
+        "file": "guia-el-hierro.pdf",
+        "title": "Guía de campo: buceamos en El Hierro",
+        "text": "¡Aprobado! En el puente de diciembre buceamos en La Restinga. Aquí tienes lo que podremos ver en el Mar de las Calmas: peces, moluscos, algas, temperaturas, qué ponerse y la señal de cada bicho. Llévala en el móvil o imprímela.",
+        "button": "Descargar la guía (PDF)"
+      }
+    },
+    {
+      "id": "bitacora",
+      "type": "logic",
+      "title": "El cuaderno mojado",
+      "intro": "Usa la cuadrícula de deducción para tachar (✗) y confirmar (✓), y rellena la tabla final.",
+      "logic": {
+        "story": "El cuaderno de inmersiones del verano se mojó y solo se salvaron estas notas. Reconstruye, para cada inmersión, la profundidad máxima, qué bicho estrella se vio y en qué mes fue. Ninguna se repite.",
+        "rowLabel": "Inmersión",
+        "rows": [
+          "Cabo de Palos",
+          "Islas Medas",
+          "Tabarca",
+          "Cabo de Gata"
+        ],
+        "categories": [
+          {
+            "name": "Profundidad",
+            "options": [
+              "8 m",
+              "12 m",
+              "15 m",
+              "18 m"
+            ]
+          },
+          {
+            "name": "Avistamiento",
+            "options": [
+              "Mero",
+              "Pulpo",
+              "Morena",
+              "Barracuda"
+            ]
+          },
+          {
+            "name": "Mes",
+            "options": [
+              "Junio",
+              "Julio",
+              "Agosto",
+              "Septiembre"
+            ]
+          }
+        ],
+        "clues": [
+          "El mero se vio exactamente 3 metros menos profundo que la barracuda.",
+          "La inmersión menos profunda fue la de junio.",
+          "En Cabo de Gata no apareció ni el pulpo ni la barracuda, y no fue la inmersión más profunda.",
+          "La inmersión de agosto fue más profunda que la de julio.",
+          "Tabarca fue antes que las Islas Medas, y las Islas Medas antes que Cabo de Palos.",
+          "En las Islas Medas no se vio la morena.",
+          "En septiembre no se vio el pulpo.",
+          "La barracuda se vio en la inmersión más profunda, que no fue en las Islas Medas.",
+          "Cabo de Gata fue después que las Islas Medas.",
+          "La morena no estaba en Tabarca."
+        ],
+        "solution": {
+          "Cabo de Palos": [
+            "18 m",
+            "Barracuda",
+            "Agosto"
+          ],
+          "Islas Medas": [
+            "15 m",
+            "Mero",
+            "Julio"
+          ],
+          "Tabarca": [
+            "8 m",
+            "Pulpo",
+            "Junio"
+          ],
+          "Cabo de Gata": [
+            "12 m",
+            "Morena",
+            "Septiembre"
+          ]
+        }
+      }
+    }
+  ]
+}
